@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "每日复盘/Week 1/2026.5.30.md",
+                "file": "每日复盘/Week 2/2026.6.7-week2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026.5.30"
+              "title": "2026.6.7-week2"
             }
           }
         ]
@@ -49,7 +49,7 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "",
+            "query": "名字",
             "matchingCase": false,
             "explainSearch": false,
             "collapseAll": false,
@@ -100,7 +100,7 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 1
   },
   "right": {
     "id": "70d54204fcf5e573",
@@ -112,7 +112,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "系统/执行手册.md",
+            "file": "生活系统/名字备选.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -168,8 +168,15 @@
   },
   "active": "5b5fe68f582421fa",
   "lastOpenFiles": [
-    "每日复盘/Week 1/2026.5.24-week1.md",
+    "生活系统/名字备选.md",
+    "每日复盘/2026.6.22.md",
+    "每日复盘/Week 2/2026.6.7-week2.md",
+    "每日复盘/2026.6.16.md",
+    "每日复盘/_模板.md",
+    "每日复盘/2026.6.6.md",
+    "每日复盘/2026.6.2.md",
     "每日复盘/Week 1/2026.5.30.md",
+    "每日复盘/Week 1/2026.5.24-week1.md",
     "2026.5.26.md",
     "2026-05-26.md",
     "每日复盘/Week 1/2026.5.26.md",
@@ -189,13 +196,6 @@
     "2026.5.17.md",
     "2026.5.16.md",
     "2026.5.15.md",
-    "工作思考/AFC_Study_Roadmap_Obsidian.md",
-    "每日复盘/2026.5.15.md",
-    "内省/2026-05-14-敢于平庸才能变得优秀.md",
-    "2026.5.14.md",
-    "每日复盘/2026.5.13.md",
-    "每日复盘/2026.5.14.md",
-    "读书笔记/2026.5.14-The Inner Game of Tennis.md",
     "超级个体金字塔.drawio",
     "super-individual-pyramid.drawio",
     "随笔",
